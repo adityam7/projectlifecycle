@@ -1,0 +1,56 @@
+{
+  "phases": [
+    {
+      "id": "scoping",
+      "name": "Project Scoping & Validation",
+      "orderIndex": 0,
+      "checklist_bullets": [
+        "Requirements gathering workshops completed",
+        "Product Requirements Document (PRD) finalized",
+        "Functional and non-functional requirements separated",
+        "Edge cases mapped and documented",
+        "Out-of-scope boundaries explicitly locked",
+        "Kickoff meeting held to establish constraints and communication cadence"
+      ]
+    },
+    {
+      "id": "planning",
+      "name": "Planning & Architecture",
+      "orderIndex": 1,
+      "checklist_bullets": [
+        "Technology stack formally evaluated and selected",
+        "High-Level Design (HLD) documented (macro architecture)",
+        "Low-Level Design (LLD) documented (internal logic)",
+        "Request for Comments (RFC) approved by stakeholders",
+        "Development milestones and sprints defined",
+        "Client has created and legally owns all cloud infrastructure accounts"
+      ]
+    },
+    {
+      "id": "execution",
+      "name": "Execution",
+      "orderIndex": 2,
+      "checklist_bullets": [
+        "Feature prioritization framework applied strictly to backlog",
+        "Continuous Integration / Continuous Deployment (CI/CD) pipelines active",
+        "Automated testing suite integrated into development cycle",
+        "First functional prototype delivered to client for feedback loop",
+        "Regular structured updates communicated (daily/weekly)",
+        "RAID log frequently updated with emerging risks"
+      ]
+    },
+    {
+      "id": "delivery",
+      "name": "Delivery & Handoff",
+      "orderIndex": 3,
+      "checklist_bullets": [
+        "Application passed full Quality Assurance (QA) audit",
+        "System and Architecture Documentation packaged",
+        "Developer Setup Guides and JIT User Documentation written",
+        "Resource Inventory complete (licenses, admin access, API keys)",
+        "Formal and legal sign-off obtained from key stakeholders",
+        "Final invoice submitted (IP transfer gated by payment)"
+      ]
+    }
+  ]
+}
