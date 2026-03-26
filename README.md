@@ -1,73 +1,74 @@
-# React + TypeScript + Vite
+<div align="center">
+  <img src="public/favicon.svg" alt="Project Lifecycle Dashboard" width="120" />
+</div>
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+<h1 align="center">Project Lifecycle Dashboard</h1>
 
-Currently, two official plugins are available:
+<div align="center">
+  <strong>A comprehensive, offline-first dashboard for managing freelance software project lifecycles.</strong>
+</div>
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+<br />
 
-## React Compiler
+## 📖 Overview
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+The **Project Lifecycle Dashboard** is a powerful, locally-hosted tool designed to systematically execute and track freelance software projects from inception to completion. Built with a focus on deep privacy and speed, the application relies on an **offline-first architecture** (powered by IndexedDB) to ensure your sensitive project data, RAID logs, and communication histories remain securely on your local machine.
 
-## Expanding the ESLint configuration
+It features guided phase execution, granular task workflows, automated metric widgets, and professional project tracking—all wrapped in a cohesive, highly-responsive modern user interface.
 
-If you are developing a production application, we recommend updating the configuration to enable type-aware lint rules:
+## 🏗️ Architecture & Documentation
 
-```js
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
+This project was built methodically using a structured design approach. For deep dives into the system architecture, decisions, and constraints, please review our core documentation:
 
-      // Remove tseslint.configs.recommended and replace with this
-      tseslint.configs.recommendedTypeChecked,
-      // Alternatively, use this for stricter rules
-      tseslint.configs.strictTypeChecked,
-      // Optionally, add this for stylistic rules
-      tseslint.configs.stylisticTypeChecked,
+- 📄 **[Product Requirements Document (PRD)](./Offline%20Project%20Execution%20Dashboard.md)** - The foundational requirements and user stories.
+- 📐 **[High Level Design (HLD)](./High%20Level%20Design.md)** - System architecture, primary components, and application flow.
+- ⚙️ **[Low Level Design (LLD)](./Low%20Level%20Design.md)** - Technical schematics, database models, and internal component APIs.
+- 📝 **[Technical Specification (Spec)](./Spec.md)** - The strict step-by-step implementation and execution plan.
+- 🎨 **[Design System](./Design%20System.md)** - UI tokens, standard component guidelines, and aesthetic rules.
+- 🔄 **[Changelog](./CHANGELOG.md)** - A chronological log of recent features and bug fixes.
 
-      // Other configs...
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
-```
+## 🚀 Getting Started
 
-You can also install [eslint-plugin-react-x](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-x) and [eslint-plugin-react-dom](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-dom) for React-specific lint rules:
+Follow these instructions to get a copy of the project up and running on your local machine.
 
-```js
-// eslint.config.js
-import reactX from 'eslint-plugin-react-x'
-import reactDom from 'eslint-plugin-react-dom'
+### Prerequisites
 
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
-      // Enable lint rules for React
-      reactX.configs['recommended-typescript'],
-      // Enable lint rules for React DOM
-      reactDom.configs.recommended,
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
-```
+Ensure you have the following installed:
+- [Node.js](https://nodejs.org/) (v18.0.0 or higher recommended)
+- [npm](https://www.npmjs.com/) (usually bundled with Node.js)
+
+### Installation
+
+1. **Clone the repository**
+   ```bash
+   git clone https://github.com/adityam7/projectlifecycle.git
+   cd projectlifecycle
+   ```
+
+2. **Install dependencies**
+   ```bash
+   npm install
+   ```
+
+3. **Start the development server**
+   ```bash
+   npm run dev
+   ```
+
+4. **Access the Application**
+   Open your browser and navigate to `http://localhost:5173` (or the specific port provided in your terminal).
+
+## 🛠️ Default Workflow & Data Seeding
+
+By default, the application is configured with a powerful internal content engine. The app pulls its execution methodologies and checklists dynamically from `guide-content.json` which is auto-compiled from markdown references (`SummaryContentGuide.md`). When launching for the first time, a default "System Core" project is generated to immediately jump-start the execution lifecycle.
+
+## ⚙️ Tech Stack
+
+- **[React 18](https://reactjs.org/)** (TypeScript)
+- **[Vite](https://vitejs.dev/)**
+- **[Tailwind CSS v4](https://tailwindcss.com/)**
+- **[Zustand](https://github.com/pmndrs/zustand)** (State Management)
+- **[Dexie.js](https://dexie.org/)** (IndexedDB / Offline Storage)
+
+## 📄 License
+This project is open-source and available under the standard MIT License.
